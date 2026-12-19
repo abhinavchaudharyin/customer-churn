@@ -87,23 +87,35 @@ customer-churn/
 
 ---
 
-## 📊 ML Pipeline
 
-Raw Data 7043 rows 21 columns
-          ↓
-Stage 1 — Exploratory Data Analysis
-          ↓
-Stage 2 — Data Cleaning and Feature Engineering
-          ↓
-Stage 3 — Model Training XGBoost and RandomForest
-          ↓
-Stage 4 — MLflow Experiment Tracking
-          ↓
-Stage 5 — SHAP Explainability
-          ↓
-Stage 6 — FastAPI Deployment
-          ↓
-Live Prediction API and Web UI ✅
+## 📊 ML Pipeline Architecture
+
+```mermaid
+flowchart TD
+    A["📂 Raw Dataset<br/>7,043 Rows × 21 Columns"]
+    
+    A --> B["Stage 1: Exploratory Data Analysis<br/>Data Visualization & Pattern Identification"]
+    
+    B --> C["Stage 2: Data Cleaning & Feature Engineering<br/>Missing Values, Encoding & Scaling"]
+    
+    C --> D["Stage 3: Model Training<br/>XGBoost & Random Forest"]
+    
+    D --> E["Stage 4: MLflow Experiment Tracking<br/>Parameters, Metrics & Model Comparison"]
+    
+    E --> F["Stage 5: SHAP Explainability<br/>Feature Importance & Model Interpretation"]
+    
+    F --> G["Stage 6: FastAPI Deployment<br/>REST API & Prediction Endpoint"]
+    
+    G --> H["🚀 Live Prediction API & Web UI"]
+    
+    style A fill:#263238,color:#fff,stroke:#90a4ae
+    style H fill:#1b5e20,color:#fff,stroke:#66bb6a
+    style D fill:#1565c0,color:#fff,stroke:#64b5f6
+    style E fill:#6a1b9a,color:#fff,stroke:#ba68c8
+    style F fill:#e65100,color:#fff,stroke:#ffb74d
+    style G fill:#00695c,color:#fff,stroke:#4db6ac
+```
+
 
 ---
 
