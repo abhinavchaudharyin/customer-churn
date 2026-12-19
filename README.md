@@ -89,30 +89,36 @@ customer-churn/
 
 
 
-## 📊 ML Pipeline Architecture
 
-```mermaid
-flowchart TB
-    A["📂 Raw Dataset<br/>7,043 Rows × 21 Columns"]
-    B["Stage 1: Exploratory Data Analysis"]
-    C["Stage 2: Data Cleaning & Feature Engineering"]
-    D["Stage 3: Model Training<br/>XGBoost & Random Forest"]
-    E["Stage 4: MLflow Experiment Tracking"]
-    F["Stage 5: SHAP Explainability"]
-    G["Stage 6: FastAPI Deployment"]
-    H["🚀 Live Prediction API & Web UI"]
+## 📊 ML Pipeline
 
-    A --> B --> C --> D --> E --> F --> G --> H
-
-    style A fill:#263238,color:#fff
-    style B fill:#1565c0,color:#fff
-    style C fill:#1565c0,color:#fff
-    style D fill:#1565c0,color:#fff
-    style E fill:#6a1b9a,color:#fff
-    style F fill:#e65100,color:#fff
-    style G fill:#00695c,color:#fff
-    style H fill:#1b5e20,color:#fff
+```text
+Raw Dataset (7,043 Rows × 21 Columns)
+              |
+              ▼
+Stage 1: Exploratory Data Analysis (EDA)
+              |
+              ▼
+Stage 2: Data Cleaning & Feature Engineering
+              |
+              ▼
+Stage 3: Model Training
+         - XGBoost
+         - Random Forest
+              |
+              ▼
+Stage 4: MLflow Experiment Tracking
+              |
+              ▼
+Stage 5: SHAP Explainability
+              |
+              ▼
+Stage 6: FastAPI Deployment
+              |
+              ▼
+🚀 Live Prediction API & Web UI
 ```
+
 
 
 ---
